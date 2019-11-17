@@ -2,7 +2,7 @@ Welcome to the sample_repo wiki!
 
 # System documentation
 
-* Feature A
+* [Feature A](https://github.com/HKPCF/sample_repo/wiki/Feature-A-description)
 * Feature B
 * Feature C
 
